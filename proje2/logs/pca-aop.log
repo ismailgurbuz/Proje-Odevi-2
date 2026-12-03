@@ -1,0 +1,81 @@
+2026-12-03 21:11:38.249 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] VeriSetiServisi.irisVeriSetiniYukle() (Iris CSV veri setinin yüklenmesi) çağrılıyor | Argümanlar: ["classpath:data/iris.csv"]
+2026-12-03 21:11:38.253 [main] INFO  c.i.pca.aspect.VeriDogrulamaAspect - [DOĞRULAMA] VeriSetiServisi.irisVeriSetiniYukle() giriş parametreleri tüm kurallardan başarıyla geçti.
+2026-12-03 21:11:38.263 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] VeriSetiServisi.irisVeriSetiniYukle() tamamlandı | Süre: 3.526 ms (3525.8 µs) | Eşik: 300 ms | Durum=BAŞARILI
+2026-12-03 21:11:38.264 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] VeriSetiServisi.irisVeriSetiniYukle | Durum=BAŞARILI | Süre=11.424 ms | BellekΔ=512.00 KB
+2026-12-03 21:11:38.267 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-ÇIKIŞ] VeriSetiServisi.irisVeriSetiniYukle() başarıyla tamamlandı | Dönüş: IrisVeriSeti(150 örnek, 4 özellik)
+2026-12-03 21:11:38.268 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] VeriSetiServisi.irisVeriSetiniYukle() işlem adımı sonlandı.
+2026-12-03 21:11:38.268 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] VeriSetiServisi.veriSetiniIncele() (Veri setinin kapsamı ve tanımlayıcı istatistiklerin incelenmesi) çağrılıyor | Argümanlar: [IrisVeriSeti(150 örnek, 4 özellik)]
+2026-12-03 21:11:38.269 [main] INFO  c.i.pca.aspect.VeriDogrulamaAspect - [DOĞRULAMA] VeriSetiServisi.veriSetiniIncele() giriş parametreleri tüm kurallardan başarıyla geçti.
+2026-12-03 21:11:38.272 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] VeriSetiServisi.veriSetiniIncele() tamamlandı | Süre: 3.301 ms (3300.8 µs) | Eşik: 300 ms | Durum=BAŞARILI
+2026-12-03 21:11:38.272 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] VeriSetiServisi.veriSetiniIncele | Durum=BAŞARILI | Süre=3.719 ms | BellekΔ=0.00 KB
+2026-12-03 21:11:38.272 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-ÇIKIŞ] VeriSetiServisi.veriSetiniIncele() başarıyla tamamlandı | Dönüş: null
+2026-12-03 21:11:38.273 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] VeriSetiServisi.veriSetiniIncele() işlem adımı sonlandı.
+2026-12-03 21:11:38.273 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] VeriSetiServisi.onIslemeUygula() (Z-Score standardizasyonu ile veri ön işleme) çağrılıyor | Argümanlar: [IrisVeriSeti(150 örnek, 4 özellik)]
+2026-12-03 21:11:38.274 [main] INFO  c.i.pca.aspect.VeriDogrulamaAspect - [DOĞRULAMA] VeriSetiServisi.onIslemeUygula() giriş parametreleri tüm kurallardan başarıyla geçti.
+2026-12-03 21:11:38.274 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] VeriSetiServisi.onIslemeUygula() tamamlandı | Süre: 0.490 ms (489.7 µs) | Eşik: 200 ms | Durum=BAŞARILI
+2026-12-03 21:11:38.274 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] VeriSetiServisi.onIslemeUygula | Durum=BAŞARILI | Süre=0.644 ms | BellekΔ=0.00 KB
+2026-12-03 21:11:38.274 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-ÇIKIŞ] VeriSetiServisi.onIslemeUygula() başarıyla tamamlandı | Dönüş: double[150][4]
+2026-12-03 21:11:38.274 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] VeriSetiServisi.onIslemeUygula() işlem adımı sonlandı.
+2026-12-03 21:11:38.277 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] PcaAnalizServisi.kovaryansMatrisiHesapla() (Standartlaştırılmış veri üzerinden kovaryans matrisi hesaplanması) çağrılıyor | Argümanlar: [double[150][4]]
+2026-12-03 21:11:38.277 [main] INFO  c.i.pca.aspect.VeriDogrulamaAspect - [DOĞRULAMA] PcaAnalizServisi.kovaryansMatrisiHesapla() giriş parametreleri tüm kurallardan başarıyla geçti.
+2026-12-03 21:11:38.288 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] PcaAnalizServisi.kovaryansMatrisiHesapla() tamamlandı | Süre: 10.265 ms (10264.6 µs) | Eşik: 200 ms | Durum=BAŞARILI
+2026-12-03 21:11:38.288 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] PcaAnalizServisi.kovaryansMatrisiHesapla | Durum=BAŞARILI | Süre=10.780 ms | BellekΔ=512.00 KB
+2026-12-03 21:11:38.289 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-ÇIKIŞ] PcaAnalizServisi.kovaryansMatrisiHesapla() başarıyla tamamlandı | Dönüş: double[4][4]
+2026-12-03 21:11:38.289 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] PcaAnalizServisi.kovaryansMatrisiHesapla() işlem adımı sonlandı.
+2026-12-03 21:11:38.290 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] PcaAnalizServisi.pcaUygula() (Özdeğer/özvektör ayrıştırması ve PCA projeksiyonu) çağrılıyor | Argümanlar: [IrisVeriSeti(150 örnek, 4 özellik), double[150][4], double[4][4], 2]
+2026-12-03 21:11:38.291 [main] INFO  c.i.pca.aspect.VeriDogrulamaAspect - [DOĞRULAMA] PcaAnalizServisi.pcaUygula() giriş parametreleri tüm kurallardan başarıyla geçti.
+2026-12-03 21:11:38.312 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] PcaAnalizServisi.pcaUygula() tamamlandı | Süre: 20.356 ms (20356.5 µs) | Eşik: 300 ms | Durum=BAŞARILI
+2026-12-03 21:11:38.312 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] PcaAnalizServisi.pcaUygula | Durum=BAŞARILI | Süre=20.973 ms | BellekΔ=512.00 KB
+2026-12-03 21:11:38.312 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-ÇIKIŞ] PcaAnalizServisi.pcaUygula() başarıyla tamamlandı | Dönüş: PcaSonucu(bileşen=2, PC1=72.77%, PC2=23.03%)
+2026-12-03 21:11:38.312 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] PcaAnalizServisi.pcaUygula() işlem adımı sonlandı.
+2026-12-03 21:11:38.323 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] PcaAnalizServisi.sonuclariCsvOlarakKaydet() (PCA projeksiyon sonuçlarının CSV dosyasına kaydedilmesi) çağrılıyor | Argümanlar: [PcaSonucu(bileşen=2, PC1=72.77%, PC2=23.03%), "output/iris_pca_sonuclari.csv"]
+2026-12-03 21:11:38.333 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] PcaAnalizServisi.sonuclariCsvOlarakKaydet() tamamlandı | Süre: 9.428 ms (9428.2 µs) | Eşik: 300 ms | Durum=BAŞARILI
+2026-12-03 21:11:38.333 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] PcaAnalizServisi.sonuclariCsvOlarakKaydet | Durum=BAŞARILI | Süre=9.812 ms | BellekΔ=512.00 KB
+2026-12-03 21:11:38.333 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-ÇIKIŞ] PcaAnalizServisi.sonuclariCsvOlarakKaydet() başarıyla tamamlandı | Dönüş: null
+2026-12-03 21:11:38.333 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] PcaAnalizServisi.sonuclariCsvOlarakKaydet() işlem adımı sonlandı.
+2026-12-03 21:11:38.334 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] GorsellestirmeServisi.pcaDagilimGrafigiOlustur() (PC1-PC2 dağılım grafiğinin (Scatter Plot) PNG olarak üretilmesi) çağrılıyor | Argümanlar: [PcaSonucu(bileşen=2, PC1=72.77%, PC2=23.03%), "output/pca_scatter_plot.png"]
+2026-12-03 21:11:40.873 [main] WARN  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA-UYARI] GorsellestirmeServisi.pcaDagilimGrafigiOlustur() eşik değeri (1500 ms) aşıldı! Süre: 2538.559 ms (2538558.8 µs) | Durum=BAŞARILI
+2026-12-03 21:11:40.873 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] GorsellestirmeServisi.pcaDagilimGrafigiOlustur | Durum=BAŞARILI | Süre=2538.880 ms | BellekΔ=-32793.09 KB
+2026-12-03 21:11:40.873 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-ÇIKIŞ] GorsellestirmeServisi.pcaDagilimGrafigiOlustur() başarıyla tamamlandı | Dönüş: null
+2026-12-03 21:11:40.873 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] GorsellestirmeServisi.pcaDagilimGrafigiOlustur() işlem adımı sonlandı.
+2026-12-03 21:11:40.875 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] GorsellestirmeServisi.screePlotOlustur() (Açıklanan varyans Scree Plot grafiğinin PNG olarak üretilmesi) çağrılıyor | Argümanlar: [PcaSonucu(bileşen=2, PC1=72.77%, PC2=23.03%), "output/pca_scree_plot.png"]
+2026-12-03 21:11:40.927 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] GorsellestirmeServisi.screePlotOlustur() tamamlandı | Süre: 51.130 ms (51130.3 µs) | Eşik: 1500 ms | Durum=BAŞARILI
+2026-12-03 21:11:40.927 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] GorsellestirmeServisi.screePlotOlustur | Durum=BAŞARILI | Süre=51.482 ms | BellekΔ=5120.00 KB
+2026-12-03 21:11:40.927 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-ÇIKIŞ] GorsellestirmeServisi.screePlotOlustur() başarıyla tamamlandı | Dönüş: null
+2026-12-03 21:11:40.927 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] GorsellestirmeServisi.screePlotOlustur() işlem adımı sonlandı.
+2026-12-03 21:11:40.927 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] VeriSetiServisi.veriSetiniIncele() (Veri setinin kapsamı ve tanımlayıcı istatistiklerin incelenmesi) çağrılıyor | Argümanlar: [null]
+2026-12-03 21:11:40.928 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] VeriSetiServisi.veriSetiniIncele() tamamlandı | Süre: 0.174 ms (173.7 µs) | Eşik: 300 ms | Durum=HATALI
+2026-12-03 21:11:40.928 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] VeriSetiServisi.veriSetiniIncele | Durum=HATALI | Süre=0.383 ms | BellekΔ=0.00 KB
+2026-12-03 21:11:40.928 [main] ERROR c.iris.pca.aspect.HataYonetimiAspect - [HATA-YÖNETİMİ] Kategori=VERİ_DOĞRULAMA_HATASI | Metod=VeriSetiServisi.veriSetiniIncele() | HataTürü=VeriDogrulamaHatasi | Mesaj=VeriSetiServisi.veriSetiniIncele() metoduna null argüman gönderilemez. | KökNeden=Yok | Argümanlar=[null]
+2026-12-03 21:11:40.929 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] VeriSetiServisi.veriSetiniIncele() işlem adımı sonlandı.
+2026-12-03 21:11:40.929 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] VeriSetiServisi.onIslemeUygula() (Z-Score standardizasyonu ile veri ön işleme) çağrılıyor | Argümanlar: [IrisVeriSeti(2 örnek, 4 özellik)]
+2026-12-03 21:11:40.929 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] VeriSetiServisi.onIslemeUygula() tamamlandı | Süre: 0.059 ms (59.4 µs) | Eşik: 200 ms | Durum=HATALI
+2026-12-03 21:11:40.929 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] VeriSetiServisi.onIslemeUygula | Durum=HATALI | Süre=0.163 ms | BellekΔ=0.00 KB
+2026-12-03 21:11:40.929 [main] ERROR c.iris.pca.aspect.HataYonetimiAspect - [HATA-YÖNETİMİ] Kategori=VERİ_DOĞRULAMA_HATASI | Metod=VeriSetiServisi.onIslemeUygula() | HataTürü=VeriDogrulamaHatasi | Mesaj=1. örnekte pozitif olmayan botanik ölçüm değeri (-1,5000) tespit edildi. | KökNeden=Yok | Argümanlar=[IrisVeriSeti(2 örnek, 4 özellik)]
+2026-12-03 21:11:40.929 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] VeriSetiServisi.onIslemeUygula() işlem adımı sonlandı.
+2026-12-03 21:11:40.930 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] PcaAnalizServisi.kovaryansMatrisiHesapla() (Standartlaştırılmış veri üzerinden kovaryans matrisi hesaplanması) çağrılıyor | Argümanlar: [double[2][4]]
+2026-12-03 21:11:40.930 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] PcaAnalizServisi.kovaryansMatrisiHesapla() tamamlandı | Süre: 0.031 ms (31.0 µs) | Eşik: 200 ms | Durum=HATALI
+2026-12-03 21:11:40.930 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] PcaAnalizServisi.kovaryansMatrisiHesapla | Durum=HATALI | Süre=0.148 ms | BellekΔ=0.00 KB
+2026-12-03 21:11:40.930 [main] ERROR c.iris.pca.aspect.HataYonetimiAspect - [HATA-YÖNETİMİ] Kategori=VERİ_DOĞRULAMA_HATASI | Metod=PcaAnalizServisi.kovaryansMatrisiHesapla() | HataTürü=VeriDogrulamaHatasi | Mesaj=Matris[0][1] konumunda NaN veya Infinite değer tespit edildi. | KökNeden=Yok | Argümanlar=[double[2][4]]
+2026-12-03 21:11:40.930 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] PcaAnalizServisi.kovaryansMatrisiHesapla() işlem adımı sonlandı.
+2026-12-03 21:11:40.930 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] PcaAnalizServisi.pcaUygula() (Özdeğer/özvektör ayrıştırması ve PCA projeksiyonu) çağrılıyor | Argümanlar: [IrisVeriSeti(150 örnek, 4 özellik), double[150][4], double[4][4], 6]
+2026-12-03 21:11:40.931 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] PcaAnalizServisi.pcaUygula() tamamlandı | Süre: 0.095 ms (95.0 µs) | Eşik: 300 ms | Durum=HATALI
+2026-12-03 21:11:40.931 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] PcaAnalizServisi.pcaUygula | Durum=HATALI | Süre=0.270 ms | BellekΔ=0.00 KB
+2026-12-03 21:11:40.931 [main] ERROR c.iris.pca.aspect.HataYonetimiAspect - [HATA-YÖNETİMİ] Kategori=VERİ_DOĞRULAMA_HATASI | Metod=PcaAnalizServisi.pcaUygula() | HataTürü=VeriDogrulamaHatasi | Mesaj=PCA bileşen sayısı (6), özellik sayısından (4) büyük olamaz. | KökNeden=Yok | Argümanlar=[IrisVeriSeti(150 örnek, 4 özellik), double[150][4], double[4][4], 6]
+2026-12-03 21:11:40.931 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] PcaAnalizServisi.pcaUygula() işlem adımı sonlandı.
+2026-12-03 21:11:40.931 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] VeriSetiServisi.irisVeriSetiniYukle() (Iris CSV veri setinin yüklenmesi) çağrılıyor | Argümanlar: ["olmayan/dizin/iris_yok.csv"]
+2026-12-03 21:11:40.931 [main] INFO  c.i.pca.aspect.VeriDogrulamaAspect - [DOĞRULAMA] VeriSetiServisi.irisVeriSetiniYukle() giriş parametreleri tüm kurallardan başarıyla geçti.
+2026-12-03 21:11:40.931 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] VeriSetiServisi.irisVeriSetiniYukle() tamamlandı | Süre: 0.166 ms (166.2 µs) | Eşik: 300 ms | Durum=HATALI
+2026-12-03 21:11:40.931 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] VeriSetiServisi.irisVeriSetiniYukle | Durum=HATALI | Süre=0.250 ms | BellekΔ=0.00 KB
+2026-12-03 21:11:40.931 [main] ERROR c.iris.pca.aspect.HataYonetimiAspect - [HATA-YÖNETİMİ] Kategori=VERİ_YÜKLEME_HATASI | Metod=VeriSetiServisi.irisVeriSetiniYukle() | HataTürü=VeriYuklemeHatasi | Mesaj=Dosya sisteminde veri dosyası bulunamadı: olmayan/dizin/iris_yok.csv | KökNeden=Yok | Argümanlar=["olmayan/dizin/iris_yok.csv"]
+2026-12-03 21:11:40.931 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] VeriSetiServisi.irisVeriSetiniYukle() işlem adımı sonlandı.
+2026-12-03 21:11:40.933 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] GorsellestirmeServisi.performansGrafigiOlustur() (AOP metod performans metrikleri grafiğinin PNG olarak üretilmesi) çağrılıyor | Argümanlar: [ArrayList(size=8), "output/aop_performans_grafigi.png"]
+2026-12-03 21:11:40.980 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] GorsellestirmeServisi.performansGrafigiOlustur() tamamlandı | Süre: 46.425 ms (46425.0 µs) | Eşik: 1500 ms | Durum=BAŞARILI
+2026-12-03 21:11:40.980 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] GorsellestirmeServisi.performansGrafigiOlustur | Durum=BAŞARILI | Süre=46.821 ms | BellekΔ=5120.00 KB
+2026-12-03 21:11:40.981 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-ÇIKIŞ] GorsellestirmeServisi.performansGrafigiOlustur() başarıyla tamamlandı | Dönüş: null
+2026-12-03 21:11:40.981 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] GorsellestirmeServisi.performansGrafigiOlustur() işlem adımı sonlandı.
+2026-12-03 21:11:40.984 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-GİRİŞ] GorsellestirmeServisi.grafikleriPenceredeGoster() (Grafiklerin Swing penceresinde görüntülenmesi) çağrılıyor | Argümanlar: [PcaSonucu(bileşen=2, PC1=72.77%, PC2=23.03%), ArrayList(size=9)]
+2026-12-03 21:11:40.986 [main] INFO  com.iris.pca.aspect.ZamanlamaAspect - [ZAMANLAMA] GorsellestirmeServisi.grafikleriPenceredeGoster() tamamlandı | Süre: 1.305 ms (1304.9 µs) | Eşik: 2000 ms | Durum=BAŞARILI
+2026-12-03 21:11:40.986 [main] DEBUG c.i.p.aspect.PerformansMetrikAspect - [PERFORMANS] GorsellestirmeServisi.grafikleriPenceredeGoster | Durum=BAŞARILI | Süre=1.590 ms | BellekΔ=437.02 KB
+2026-12-03 21:11:40.986 [main] INFO  com.iris.pca.aspect.LoglamaAspect - [LOG-ÇIKIŞ] GorsellestirmeServisi.grafikleriPenceredeGoster() başarıyla tamamlandı | Dönüş: null
+2026-12-03 21:11:40.986 [main] DEBUG com.iris.pca.aspect.LoglamaAspect - [LOG-SON] GorsellestirmeServisi.grafikleriPenceredeGoster() işlem adımı sonlandı.
